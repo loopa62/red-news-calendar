@@ -626,7 +626,7 @@
       "source": "ForexFactory",
       "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
       "first_seen_at": "2026-11-29T08:39:24.203976Z",
-      "last_seen_at": "2026-12-03T11:23:30.436715Z",
+      "last_seen_at": "2026-12-04T07:49:35.306631Z",
       "last_changed_at": "2026-12-02T08:51:48.776229Z",
       "status": "active",
       "observed_week": "2026-W48"
@@ -647,26 +647,13 @@
       "source": "ForexFactory",
       "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
       "first_seen_at": "2026-11-29T08:39:24.203976Z",
-      "last_seen_at": "2026-12-03T11:23:30.436715Z",
+      "last_seen_at": "2026-12-04T07:49:35.306631Z",
       "last_changed_at": "2026-11-29T08:39:24.203976Z",
       "status": "active",
       "observed_week": "2026-W48"
     }
   },
   "runs": [
-    {
-      "timestamp": "2026-11-03T14:14:47.843288Z",
-      "status": "success",
-      "source_events": 115,
-      "usd_events": 33,
-      "usd_high_impact": 4,
-      "quality_filter_passed": 2,
-      "non_usd_super_events": 6,
-      "final_red_news": 8,
-      "added": 0,
-      "updated": 0,
-      "removed": 0
-    },
     {
       "timestamp": "2026-11-03T15:52:18.636631Z",
       "status": "success",
@@ -1943,6 +1930,19 @@
     },
     {
       "timestamp": "2026-12-03T11:23:30.355056Z",
+      "status": "success",
+      "source_events": 106,
+      "usd_events": 23,
+      "usd_high_impact": 3,
+      "quality_filter_passed": 2,
+      "non_usd_super_events": 0,
+      "final_red_news": 2,
+      "added": 0,
+      "updated": 0,
+      "removed": 0
+    },
+    {
+      "timestamp": "2026-12-04T07:49:35.212112Z",
       "status": "success",
       "source_events": 106,
       "usd_events": 23,
