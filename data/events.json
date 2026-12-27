@@ -984,25 +984,33 @@
       "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
       "first_seen_at": "2026-12-20T07:56:58.049803Z",
       "last_seen_at": "2026-12-27T00:36:42.996174Z",
-      "last_changed_at": "2026-12-20T07:56:58.049803Z",
+      "last_changed_at": "2026-12-27T07:04:13.162401Z",
+      "status": "removed",
+      "observed_week": "2026-W52"
+    },
+    "ce1c2207e556dfb104b9b050@red-news-calendar": {
+      "uid": "ce1c2207e556dfb104b9b050@red-news-calendar",
+      "source_id": null,
+      "event_name": "FOMC Meeting Minutes",
+      "normalized_name": "fomc meeting minutes",
+      "currency": "USD",
+      "impact": "HIGH",
+      "classification": "HIGH",
+      "datetime_utc": "2026-12-30T19:00:00Z",
+      "datetime_local": "2026-12-31T02:00:00+07:00",
+      "timezone": "Asia/Jakarta",
+      "forecast": "",
+      "previous": "",
+      "source": "ForexFactory",
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "first_seen_at": "2026-12-27T07:04:13.127825Z",
+      "last_seen_at": "2026-12-27T07:04:13.127825Z",
+      "last_changed_at": "2026-12-27T07:04:13.127825Z",
       "status": "active",
       "observed_week": "2026-W52"
     }
   },
   "runs": [
-    {
-      "timestamp": "2026-11-21T01:25:20.327622Z",
-      "status": "success",
-      "source_events": 126,
-      "usd_events": 47,
-      "usd_high_impact": 4,
-      "quality_filter_passed": 4,
-      "non_usd_super_events": 0,
-      "final_red_news": 4,
-      "added": 0,
-      "updated": 0,
-      "removed": 0
-    },
     {
       "timestamp": "2026-11-21T09:39:04.949699Z",
       "status": "success",
@@ -2289,6 +2297,19 @@
       "added": 0,
       "updated": 0,
       "removed": 0
+    },
+    {
+      "timestamp": "2026-12-27T07:04:13.127825Z",
+      "status": "success",
+      "source_events": 37,
+      "usd_events": 11,
+      "usd_high_impact": 1,
+      "quality_filter_passed": 1,
+      "non_usd_super_events": 0,
+      "final_red_news": 1,
+      "added": 1,
+      "updated": 0,
+      "removed": 1
     }
   ]
 }
