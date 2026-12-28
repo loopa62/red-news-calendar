@@ -1004,26 +1004,13 @@
       "source": "ForexFactory",
       "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
       "first_seen_at": "2026-12-27T07:04:13.127825Z",
-      "last_seen_at": "2026-12-28T06:04:37.978760Z",
+      "last_seen_at": "2026-12-28T16:24:20.976410Z",
       "last_changed_at": "2026-12-27T07:04:13.127825Z",
       "status": "active",
       "observed_week": "2026-W52"
     }
   },
   "runs": [
-    {
-      "timestamp": "2026-11-22T11:10:51.880693Z",
-      "status": "success",
-      "source_events": 75,
-      "usd_events": 24,
-      "usd_high_impact": 2,
-      "quality_filter_passed": 1,
-      "non_usd_super_events": 0,
-      "final_red_news": 1,
-      "added": 1,
-      "updated": 0,
-      "removed": 0
-    },
     {
       "timestamp": "2026-11-22T19:28:54.281638Z",
       "status": "success",
@@ -2303,6 +2290,19 @@
       "status": "success",
       "source_events": 37,
       "usd_events": 11,
+      "usd_high_impact": 1,
+      "quality_filter_passed": 1,
+      "non_usd_super_events": 0,
+      "final_red_news": 1,
+      "added": 0,
+      "updated": 0,
+      "removed": 0
+    },
+    {
+      "timestamp": "2026-12-28T16:24:20.845317Z",
+      "status": "success",
+      "source_events": 38,
+      "usd_events": 12,
       "usd_high_impact": 1,
       "quality_filter_passed": 1,
       "non_usd_super_events": 0,
